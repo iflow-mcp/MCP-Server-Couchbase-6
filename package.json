@@ -1,5 +1,5 @@
 {
-  "name": "@couchbasedatabase/couchbase-mcp",
+  "name": "@iflow-mcp/MCP-Server-Couchbase",
   "version": "1.2.4",
   "description": "A Couchbase MCP server for LLMs",
   "repository": {
@@ -10,7 +10,6 @@
   "scripts": {
     "build": "tsc",
     "start": "tsc && node dist/index.js",
-    "postinstall": "node dist/bin/cli.js",
     "release": "npm run build && npm publish --access public"
   },
   "keywords": [
